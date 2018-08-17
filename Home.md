@@ -3,8 +3,8 @@ Welcome to the qEngage framework spec wiki. This wiki will guide you in depth ab
 
 # Contents
   - [Overview](https://github.com/qEngage/framework-spec/blob/master/README.md)
-  - [Guides]
-  - [Support]
+  - [Guides](https://github.com/qEngage/framework-spec/tree/master/guides)
+  - [Support](mailto:tejnikumbh.competitions@gmail.com)
 
 # Author
   - Tejas Nikumbh
